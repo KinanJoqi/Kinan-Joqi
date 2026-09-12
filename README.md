@@ -10,4 +10,5 @@ Willkommen auf meinem Profil! Ich beschäftige mich intensiv mit **Cybersecurity
 
 ---
  **Connect:** https://linktr.ee/KinanJoqi
+ **Instagramm:** https://www.instagram.com/kinan.jq
 
