@@ -1,4 +1,4 @@
-# Kinan-Joqi
+# Kinan Joqi
 # Hey, ich bin Kinan 👋
 
 Willkommen auf meinem Profil! Ich beschäftige mich intensiv mit **Cybersecurity, Programmierung und Elektronik**.
