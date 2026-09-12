@@ -9,6 +9,7 @@ Willkommen auf meinem Profil! Ich beschäftige mich intensiv mit **Cybersecurity
 *  **Hardware & Tech:** Mikrokontroller, Elektronik & eigene Hardware-Projekte
 
 ---
- **Connect:** https://linktr.ee/KinanJoqi
+ **Connect:** 
+https://linktr.ee/KinanJoqi
  **Instagramm:** https://www.instagram.com/kinan.jq
 
