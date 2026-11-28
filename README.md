@@ -1,15 +1,19 @@
-# Kinan Joqi
 # Hey, ich bin Kinan 👋
 
-Willkommen auf meinem Profil! Ich beschäftige mich intensiv mit **Cybersecurity, Programmierung und Elektronik**.
+Cybersecurity · Python · Linux · Elektronik
 
-###  Was ich mache:
-*  **Ethical Hacking & Security:** Pen-Testing Labs, Linux & Network Security
-*  **Programming:** Python, Web Dev & Scripting
-*  **Hardware & Tech:** Mikrokontroller, Elektronik & eigene Hardware-Projekte
+Ich interessiere mich für defensive Netzwerksicherheit, Ethical Hacking in autorisierten Laboren, Programmierung und eigene Hardware-Projekte.
 
----
- **Connect:** 
-https://linktr.ee/KinanJoqi
- **Instagramm:** https://www.instagram.com/kinan.jq
+## Projekte
 
+| Projekt | Schwerpunkt | Status |
+| --- | --- | --- |
+| [Kaliki](https://github.com/KinanJoqi/Kaliki) | Linux-Assistent, Python | CLI-Starter und älterer Release |
+| [TraceLock](https://github.com/KinanJoqi/TraceLock) | Hardware-Firewall | Konzept und Offline-Prototyp |
+| [TryHackMe Journal](https://github.com/KinanJoqi/TryHackMe---Jr-penetration-tester) | Security-Labs und Lernberichte | Im Aufbau |
+
+## Interessen
+Python, Webentwicklung, Linux, Netzwerke, Mikrocontroller und Elektronik.
+
+## Kontakt
+[Linktree](https://linktr.ee/KinanJoqi) · [Instagram](https://www.instagram.com/kinan.jq)
