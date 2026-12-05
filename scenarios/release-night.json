@@ -1,0 +1,73 @@
+{
+  "start": "2026-03-10T23:59:40Z",
+  "idle_watts": 50,
+  "watts": {
+    "setup": 15,
+    "lint": 35,
+    "compile": 90,
+    "test": 60,
+    "package": 30
+  },
+  "tasks": [
+    {
+      "id": "setup",
+      "seconds": 5,
+      "needs": []
+    },
+    {
+      "id": "lint",
+      "seconds": 10,
+      "needs": [
+        "setup"
+      ]
+    },
+    {
+      "id": "compile",
+      "seconds": 40,
+      "needs": [
+        "setup"
+      ]
+    },
+    {
+      "id": "test",
+      "seconds": 25,
+      "needs": [
+        "compile"
+      ]
+    },
+    {
+      "id": "package",
+      "seconds": 5,
+      "needs": [
+        "test",
+        "lint"
+      ]
+    }
+  ],
+  "auth_events": [
+    {
+      "id": "a1",
+      "at": "2026-03-10T23:55:00Z",
+      "actor": "demo-runner",
+      "outcome": "failure"
+    },
+    {
+      "id": "a2",
+      "at": "2026-03-10T23:57:04Z",
+      "actor": "demo-runner",
+      "outcome": "failure"
+    },
+    {
+      "id": "a3",
+      "at": "2026-03-10T23:59:00Z",
+      "actor": "demo-runner",
+      "outcome": "failure"
+    },
+    {
+      "id": "a4",
+      "at": "2026-03-10T23:59:15Z",
+      "actor": "demo-runner",
+      "outcome": "success"
+    }
+  ]
+}

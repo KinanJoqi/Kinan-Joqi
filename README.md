@@ -9,6 +9,17 @@ Vier eigenständige Werkzeuge für Fragen, die beim Betrieb von Systemen auftret
 | [BuildPath](https://github.com/KinanJoqi/BuildPath) | Wie stark verzögert ein langsamerer Job das Ende einer Pipeline? | JavaScript, gerichtete Graphen, kritischer Pfad |
 | [MeterWindow](https://github.com/KinanJoqi/MeterWindow) | Wie viel Strom wurde zwischen unregelmäßigen Messwerten bezogen oder eingespeist? | Python, Zeitreihen, numerische Integration |
 
+## Release-Probe über vier Projekte
+
+Die Projektwerkstatt verbindet die vier lokalen Referenzwerkzeuge in einem reproduzierbaren Experiment. Ein Release startet kurz vor Mitternacht. Der Build-Plan bestimmt, wann die simulierten Verbraucher Strom aufnehmen. Eine zweite Berechnung kontrolliert das Integral des Energieberichts. Zum Abschluss werden die Anmeldeereignisse ausgewertet und die Ergebnisdateien in einem Manifest festgehalten.
+
+```bash
+python3 -m workshop run scenarios/release-night.json release-probe
+python3 -m workshop verify release-probe
+```
+
+Im Beispiel dauert der Build **75 Sekunden**. Ändere die Dauer eines Jobs oder seine Leistungsaufnahme und vergleiche zwei Ergebnisordner. Die über dieses Repository gepflegten Integrationsfälle stehen unter [tests](tests). Die eingebetteten CLI-Beispiele liefern die feste Referenz für diesen Versuch. Die separaten Repositories enthalten die aktuellen projektspezifischen Erweiterungen. [Versuchsaufbau und Auswertung](docs/release-rehearsal.md)
+
 ## Einstieg mit BuildPath
 
 ```bash
