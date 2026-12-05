@@ -1,13 +1,13 @@
 # Kinan Joqi · Projektwerkstatt
 
-Vier eigenständige Werkzeuge für Fragen, die beim Betrieb von Systemen auftreten. Jedes Projekt hat ein lauffähiges Beispiel, eine Beschreibung des Datenmodells und automatisierte Tests. Für die Beispiele reichen Python oder Node.js und ein lokaler Projektordner.
+Vier eigenständige Werkzeuge für Fragen, die beim Betrieb von Systemen auftreten. Jedes Projekt hat ein lauffähiges Beispiel, eine Beschreibung des Datenmodells und automatisierte Tests. Die Tabelle führt zu den einzelnen Projekt-Repositories. Im Ordner [projects](projects) liegt der gemeinsame Beispielstand, mit dem sich alle vier Werkzeuge in einem Checkout ausprobieren lassen.
 
 | Projekt | Eine Frage zum Ausprobieren | Technik |
 | --- | --- | --- |
-| [SignalLedger](projects/SignalLedger) | Welche drei Ereignisse haben einen Hinweis auf gehäufte Fehlanmeldungen ausgelöst? | Python, SQLite, gleitendes Zeitfenster |
-| [FileBaseline](projects/FileBaseline) | Welche Konfigurationsdateien wurden geändert, entfernt oder möglicherweise verschoben? | Python, SHA-256, JSON |
-| [BuildPath](projects/BuildPath) | Wie stark verzögert ein langsamerer Job das Ende einer Pipeline? | JavaScript, gerichtete Graphen, kritischer Pfad |
-| [MeterWindow](projects/MeterWindow) | Wie viel Strom wurde zwischen unregelmäßigen Messwerten bezogen oder eingespeist? | Python, Zeitreihen, numerische Integration |
+| [SignalLedger](https://github.com/KinanJoqi/SignalLedger) | Welche drei Ereignisse haben einen Hinweis auf gehäufte Fehlanmeldungen ausgelöst? | Python, SQLite, gleitendes Zeitfenster |
+| [FileBaseline](https://github.com/KinanJoqi/FileBaseline) | Welche Konfigurationsdateien wurden geändert, entfernt oder möglicherweise verschoben? | Python, SHA-256, JSON |
+| [BuildPath](https://github.com/KinanJoqi/BuildPath) | Wie stark verzögert ein langsamerer Job das Ende einer Pipeline? | JavaScript, gerichtete Graphen, kritischer Pfad |
+| [MeterWindow](https://github.com/KinanJoqi/MeterWindow) | Wie viel Strom wurde zwischen unregelmäßigen Messwerten bezogen oder eingespeist? | Python, Zeitreihen, numerische Integration |
 
 ## Einstieg mit BuildPath
 
